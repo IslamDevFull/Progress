@@ -1,0 +1,119 @@
+  /* &>div {
+    flex: 1 1 0;
+    padding: 32px;
+
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  } */
+  * {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    transition: all 0.1s;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: 1fr 10fr;
+  }
+
+  main {
+    /* outline: 1px solid red; */
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+  }
+
+  aside {
+    /* outline: 1px solid blue; */
+    box-shadow: 0px 0px 5px #aaa;
+  }
+
+  aside a {
+    display: block;
+    /* outline: 1px solid blue; */
+    padding: 10px;
+    text-decoration: none;
+  }
+
+  main div {
+    padding: 10px;
+    box-shadow: 0px 0px 5px #aaa;
+    position: relative;
+  }
+
+  main div ol {
+    padding-left: 30px;
+
+  }
+
+  li {
+    padding: 8px;
+  }
+
+  h3 {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+  }
+
+  main div ul {
+    padding-left: 30px;
+  }
+
+  .progressFon {
+    position: relative;
+    background-color: #333;
+    display: inline-block;
+    width: 100px;
+    height: 10px;
+    position: absolute;
+    right: 10px;
+  }
+
+  .progressFoiz {
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    background-color: green;
+  }
+
+  .progressNum {
+    position: absolute;
+    right: 115px;
+  }
+
+  .box {
+    outline: 0px solid red;
+    cursor: pointer;
+
+  }
+
+  .box:hover {
+    outline: 2px solid red;
+  }
+
+  .green{
+    background-color: yellowgreen;
+  }
+
+  /* =======================_JS_======================= */
+  .bgColor{
+    background-color: yellowgreen;
+  }
+  .sovet::after{
+    content: '?';
+    color: red;
+    margin-left: 5px;
+    font-weight: bold;
+  }
+  /* =======================_Backend_======================= */
+
+  section{
+    background-color: black;
+    color: white;
+    text-align: center;
+  }
